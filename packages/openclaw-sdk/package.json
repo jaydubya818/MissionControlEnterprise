@@ -19,7 +19,7 @@
   "author": "Mission Control",
   "license": "MIT",
   "dependencies": {
-    "convex": "^1.16.5"
+    "convex": "^1.52.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

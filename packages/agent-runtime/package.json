@@ -24,7 +24,7 @@
     "@mission-control/state-machine": "workspace:*",
     "@mission-control/policy-engine": "workspace:*",
     "@mission-control/memory": "workspace:*",
-    "convex": "^1.31.7",
+    "convex": "^1.52.0",
     "yaml": "^2.3.4"
   },
   "devDependencies": {

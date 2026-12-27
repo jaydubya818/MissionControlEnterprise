@@ -72,7 +72,7 @@
     "@mission-control/research-adapters": "workspace:*",
     "@mission-control/shared": "workspace:*",
     "@mission-control/workflow-engine": "workspace:*",
-    "convex": "^1.42.3"
+    "convex": "^1.52.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
@@ -100,7 +100,7 @@
       "body-parser": "2.3.0",
       "browserslist": "4.28.9",
       "express-rate-limit": "8.6.2",
-      "fast-uri": "3.1.8",
+      "fast-uri": "3.1.9",
       "file-type": "21.3.2",
       "form-data": "4.0.6",
       "ip-address": "10.7.4",
@@ -116,7 +116,7 @@
       "source-map-js": "1.2.2",
       "undici": "7.30.1",
       "uuid": "11.1.1",
-      "ws@8": "8.21.3",
+      "ws@8": "8.23.4",
       "yaml": "2.8.3"
     }
   }
